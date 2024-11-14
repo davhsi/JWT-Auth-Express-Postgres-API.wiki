@@ -32,7 +32,7 @@ Ideal for:
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/yourusername/JWT-Auth-Express-Postgres-API.git
+   git clone https://github.com/davhsi/JWT-Auth-Express-Postgres-API.git
    cd JWT-Auth-Express-Postgres-API
    ```
 
